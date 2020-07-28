@@ -14,6 +14,8 @@ The CLARIN Standards Committee will be happy to reserve a namespace string for t
 
 followed by the project name, so `cqlf` in our case. The next point is whether we need/want anything to follow, e.g. `/ns`.
 
+Meeting decision: we are going to use `https://www.clarin.eu/standards/cqlf`
+
 ## Releases
 Releases, apart from their general uses, are our way of freezing the project state for the purpose of sustainably referencing it from the text of the ISO standard.
 
