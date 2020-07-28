@@ -16,7 +16,9 @@ followed by the project name, so `cqlf` in our case. The next point is whether w
 
 ## Releases
 Releases, apart from their general uses, are our way of freezing the project state for the purpose of sustainably referencing it from the text of the ISO standard.
+
 The first, test release to demonstrate this is to be found at https://github.com/cqlf-ontology/cqlf/releases/tag/v0.5.0
 
+Documentation on GitHub releases can be found at https://docs.github.com/en/github/administering-a-repository/releasing-projects-on-github
 
 
