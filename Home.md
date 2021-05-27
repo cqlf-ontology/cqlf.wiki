@@ -2,6 +2,15 @@
 
 This page should be considered work in progress until we know how much documentation we need/want to place here, and how to structure it in an accessible manner.
 
+## Basic terms and publicly available information
+**CQLF** stands for Corpus Query _Lingua Franca_. This term is used for a family of ISO standards that encode the commonalities among various corpus query languages as well as the possible range of differences between them.
+
+There are currently two standards in the ISO family:
+* ISO 24623-1:2018 Language resource management — Corpus query lingua franca (CQLF) — [Part 1: Metamodel](https://www.iso.org/obp/ui/#iso:std:iso:24623:-1:ed-1:v1:en)
+* ISO/DIS 24623-2 Language resource management — Corpus Query Lingua Franca (CQLF) — [Part 2: Ontology](https://www.iso.org/obp/ui/#iso:std:iso:24623:-2:dis:ed-1:v1:en)
+
+Part 2 of the CQLF family encodes (roughly speaking) the structure of an ontology of corpus query language features. Much of the content of that ontology needs to be (and in some cases, already has been) supplied by corpus query language creators and users. This site is intended to be the community hub for both users of corpus query languages (when they search for query languages that could satisfy their research needs) and for corpus query language creators (to look up what functionalities are possible or sought for, and to provide data on their products, so that end users could locate them more easily).
+
 ## CQLF Ontology: Moderated community process
 Only the top layer of the Expressive Power taxonomy of the CQLF Ontology is in the normative scope of the published ISO CQLF-2 standard. The lower layers of Frames and Use Cases – as well as conformance statements for particular CQLs – are expected to be supplied by the community in a moderated process of extending the ontology. An initial version of the extended ontology, documenting the CQP and ANNIS CQLs, is provided at the following URL:
 https://github.com/cqlf-ontology/cqlf/blob/DIS2020/CQLF-2.owl
