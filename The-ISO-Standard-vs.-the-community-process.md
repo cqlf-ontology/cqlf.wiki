@@ -2,8 +2,7 @@ The overarching goal of the CQLF family of norms is to provide a common referenc
 
 This ontology structure consists of three taxonomies (sets of concepts) and (labeled) relationships between them: the Metamodel taxonomy formalizes CQLF-1; the CQL taxonomy represents individual CQLs; and the Expressive Power taxonomy is the central pillar of the ontology, describing functionalities of CQLs. Due to the aforementioned wide variability of CQL functionalities, we have subdivided this taxonomy into three levels, ranging from the generic and abstract Functionality layer to concrete search needs in the Use Case layer, for which explicit corpus queries can be formulated (the green boxes in the A-Box of the ontology). One can visualize the taxonomies and concepts as a diagram of nested boxes, illustrated by our Figure 1 below:
 
-
-
+![CQLF ontology structure](https://github.com/cqlf-ontology/cqlf/wiki/img/CQLF_ontology-structure.png)
 
 A crucial question is which parts of this matrix can be sensibly standardized. Our answer is that this applies to the Metamodel taxonomy (which is already defined by CQLF-1 and formalized in OWL-DL by CQLF-2) and the Functionality layer of the Expressive Power taxonomy (i.e. the purple boxes), which addresses individual “components” of corpus queries or search needs at an abstract level. 
 
